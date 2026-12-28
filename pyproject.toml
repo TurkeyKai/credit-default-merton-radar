@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-default-merton-radar"
+version = "0.1.0"
+description = "Zero-dependency structural credit risk & corporate distress radar: Merton/KMV Distance-to-Default solver, Altman Z-Score, implied credit spreads, Basel Vasicek Credit VaR & warm SVG reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng (TurkeyKai)"}]
+dependencies = []
+
+[project.scripts]
+credit-radar = "credit_radar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

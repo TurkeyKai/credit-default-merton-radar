@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Credit Default &amp; Merton Distance-to-Default Radar</title>
+<style>
+body{margin:0;padding:28px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+background:linear-gradient(155deg,#fdfaf5 0%,#fff4e6 55%,#fae8d0 100%);color:#3d2b1f}
+.wrap{max-width:980px;margin:0 auto}.card{background:#fffcf8;border:1px solid #efd8c2;border-radius:16px;
+padding:20px 22px;margin-bottom:18px;box-shadow:0 8px 24px rgba(124,45,18,.06)}
+h1{margin:0 0 6px;color:#7c2d12;font-size:26px}.sub{color:#785a46;font-size:14px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:12px 14px}
+.kpi .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#9a3412}
+.kpi .val{font-size:21px;font-weight:700;color:#431407;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #f2e1d0}
+th{color:#9a3412;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+</style></head><body><div class="wrap">
+<div class="card">
+  <h1>Structural Credit Risk &amp; Merton Default Radar</h1>
+  <p class="sub">KMV/Merton Distance-to-Default, Altman Z-Score &amp; Basel II/III Vasicek 99.9% Credit VaR · <b>credit-default-merton-radar</b></p>
+  <div class="kpis">
+    <div class="kpi"><div class="lbl">Portfolio EAD</div><div class="val">$50.0M</div></div>
+    <div class="kpi"><div class="lbl">Expected Loss (EL)</div><div class="val">$0.36M</div></div>
+    <div class="kpi"><div class="lbl">Vasicek 99.9% Credit VaR</div><div class="val">$1.80M</div></div>
+    <div class="kpi"><div class="lbl">Unexpected Loss Capital</div><div class="val">$1.44M</div></div>
+    <div class="kpi"><div class="lbl">EAD-Weighted Avg 1Y PD</div><div class="val">1.222%</div></div>
+  </div>
+</div>
+<div class="card"><svg viewBox="0 0 860 264" style="width:100%;height:auto;display:block;background:#fffdf9;border:1px solid #f0dfd0;border-radius:12px;"><text x="12" y="22" font-size="13" font-weight="700" fill="#7c2d12">Merton Distance-to-Default (Higher = Safer) &amp; Implied 1Y Credit Spread</text><text x="12" y="56" font-size="12" font-weight="700" fill="#431407">DIST</text><rect x="92" y="42" width="34.7" height="20" rx="6" fill="#b91c1c" opacity="0.88"/><text x="134.7" y="56" font-size="11" fill="#7c2d12">DtD 1.14σ · 1Y PD 12.62% · 788 bps (CCC/Distressed)</text><text x="12" y="90" font-size="12" font-weight="700" fill="#431407">AAL</text><rect x="92" y="76" width="64.4" height="20" rx="6" fill="#d97706" opacity="0.88"/><text x="164.4" y="90" font-size="11" fill="#7c2d12">DtD 2.12σ · 1Y PD 1.70% · 94 bps (BB)</text><text x="12" y="124" font-size="12" font-weight="700" fill="#431407">F</text><rect x="92" y="110" width="99.6" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="199.6" y="124" font-size="11" fill="#7c2d12">DtD 3.28σ · 1Y PD 0.05% · 2 bps (A)</text><text x="12" y="158" font-size="12" font-weight="700" fill="#431407">MFC</text><rect x="92" y="144" width="234.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="334.0" y="158" font-size="11" fill="#7c2d12">DtD 7.71σ · 1Y PD 0.00% · 0 bps (AAA/AA)</text><text x="12" y="192" font-size="12" font-weight="700" fill="#431407">MSFT</text><rect x="92" y="178" width="549.7" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="649.7" y="192" font-size="11" fill="#7c2d12">DtD 18.11σ · 1Y PD 0.00% · 0 bps (AAA/AA)</text><text x="12" y="226" font-size="12" font-weight="700" fill="#431407">COST</text><rect x="92" y="212" width="560.0" height="20" rx="6" fill="#15803d" opacity="0.88"/><text x="660.0" y="226" font-size="11" fill="#7c2d12">DtD 18.45σ · 1Y PD 0.00% · 0 bps (AAA/AA)</text></svg></div>
+<div class="card">
+  <h2 style="margin:0 0 10px;font-size:16px;color:#7c2d12">Corporate Issuer Credit Matrix (Sorted by Riskiest DtD First)</h2>
+  <table><thead><tr><th>Issuer</th><th>Implied V_A</th><th>Asset σ_A</th><th>Merton DtD</th><th>1Y PD</th><th>Implied Spread</th><th>Rating</th><th>Altman Z</th></tr></thead>
+  <tbody><tr><td><b>DIST</b><br><span style='font-size:11px;color:#8b6b58'>High-Yield Retail</span></td><td>$9.6B</td><td>16.2%</td><td><b>1.14σ</b></td><td>12.623%</td><td>787.6 bps</td><td>CCC/Distressed</td><td>-0.12 (DISTRESS)</td></tr>
+<tr><td><b>AAL</b><br><span style='font-size:11px;color:#8b6b58'>Airlines</span></td><td>$41.1B</td><td>13.5%</td><td><b>2.12σ</b></td><td>1.696%</td><td>93.7 bps</td><td>BB</td><td>0.68 (DISTRESS)</td></tr>
+<tr><td><b>F</b><br><span style='font-size:11px;color:#8b6b58'>Automotive</span></td><td>$132.8B</td><td>11.4%</td><td><b>3.28σ</b></td><td>0.052%</td><td>2.3 bps</td><td>A</td><td>1.05 (DISTRESS)</td></tr>
+<tr><td><b>MFC</b><br><span style='font-size:11px;color:#8b6b58'>Life Insurance</span></td><td>$71.2B</td><td>18.2%</td><td><b>7.71σ</b></td><td>0.000%</td><td>0.0 bps</td><td>AAA/AA</td><td>0.26 (DISTRESS)</td></tr>
+<tr><td><b>MSFT</b><br><span style='font-size:11px;color:#8b6b58'>Tech</span></td><td>$3,162.1B</td><td>21.6%</td><td><b>18.11σ</b></td><td>0.000%</td><td>0.0 bps</td><td>AAA/AA</td><td>9.44 (SAFE)</td></tr>
+<tr><td><b>COST</b><br><span style='font-size:11px;color:#8b6b58'>Consumer</span></td><td>$388.6B</td><td>20.5%</td><td><b>18.45σ</b></td><td>0.000%</td><td>0.0 bps</td><td>AAA/AA</td><td>9.57 (SAFE)</td></tr></tbody></table>
+</div></div></body></html>
