@@ -77,6 +77,12 @@ class TestCreditDefaultMertonRadar(unittest.TestCase):
             self.assertIn("<svg", html)
             self.assertIn("MSFT", html)
 
+    def test_vasicek_capital_decomposition_and_norm_cdf_symmetry(self) -> None:
+        cap = vasicek_portfolio_capital([(25.0, 0.02, 0.45), (15.0, 0.04, 0.50)])
+        self.assertAlmostEqual(cap.credit_var_999, cap.expected_loss + cap.unexpected_loss_capital, places=6)
+        for z in (0.0, 0.75, 1.96, 2.58):
+            self.assertAlmostEqual(norm_cdf(z) + norm_cdf(-z), 1.0, places=8)
+
 
 if __name__ == "__main__":
     unittest.main()
